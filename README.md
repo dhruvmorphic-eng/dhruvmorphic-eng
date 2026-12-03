@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="banner.jpg" width="100%" alt="Two hands reaching for each other" />
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=D97757&center=true&vCenter=true&width=600&lines=Using+Claude%2C+bro" alt="Using Claude, bro" />
 
 <br/>
@@ -47,3 +49,4 @@ dhruv:
 ## 🎬 Off the terminal
 
 Listening to qawwali and figuring out what to build next :)
+
