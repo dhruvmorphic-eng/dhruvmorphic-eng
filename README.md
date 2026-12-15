@@ -1,21 +1,23 @@
 <div align="center">
 
-<img src="banner.jpg" width="100%" alt="Two hands reaching for each other" />
+<img src="banner.jpg" width="100%" alt="Two halftone hands reaching for each other on electric blue" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=D97757&center=true&vCenter=true&width=600&lines=Using+Claude%2C+bro" alt="Using Claude, bro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=0A74FF&center=true&vCenter=true&width=640&lines=Hey%2C+I'm+Dhruv+%F0%9F%91%8B;Co-founder+%26+CEO+%40+Cnvrted;Using+Claude%2C+bro;Becoming+me%2C+dawg." alt="Hey, I'm Dhruv · Co-founder & CEO @ Cnvrted · Using Claude, bro · Becoming me, dawg." />
 
 <br/>
 
 [![X](https://img.shields.io/badge/@dhruvprad-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dhruvprad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dhruvprad/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A74FF?style=for-the-badge)](https://www.linkedin.com/in/dhruvprad/)
+[![Website](https://img.shields.io/badge/dhruvpradeep.in-0A74FF?style=for-the-badge)](https://dhruvpradeep.in/)
+[![Blog](https://img.shields.io/badge/whatithink.blog-000000?style=for-the-badge)](https://whatithink.blog/)
 
 </div>
 
-## 👋 Hey, I'm Dhruv
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A74FF&height=4&section=header" width="100%" />
 
-Becoming me, dawg.
+## ⚡ whoami
 
-I'm not a coder or designer by background. I build anyway.
+> I'm not a coder or designer by background. **I build anyway.**
 
 ```yaml
 dhruv:
@@ -27,7 +29,7 @@ dhruv:
   username_everywhere_else: dhruvprad
 ```
 
-## 🧰 My stack
+## 🧰 Toolkit
 
 <div align="center">
 
@@ -39,14 +41,17 @@ dhruv:
 
 </div>
 
-<div align="center">
-  <img src="photo-1.jpg" height="260" alt="At work in front of a big screen" />
-  <img src="photo-2.jpg" height="260" alt="Batting in the nets" />
-  <img src="photo-3.jpg" height="260" alt="Padded up in the nets" />
-  <img src="photo-4.jpg" height="260" alt="Running on a foggy morning" />
-</div>
-
 ## 🎬 Off the terminal
 
-Listening to qawwali and figuring out what to build next :)
+<div align="center">
+  <img src="photo-1.jpg" height="240" alt="At work in front of a big screen" />
+  <img src="photo-2.jpg" height="240" alt="Batting in the nets" />
+  <img src="photo-3.jpg" height="240" alt="Padded up in the nets" />
+  <img src="photo-4.jpg" height="240" alt="Running on a foggy morning" />
 
+  <br/><br/>
+
+  <sub>🎧 Listening to qawwali and figuring out what to build next :)</sub>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0A74FF&height=110&section=footer" width="100%" />
