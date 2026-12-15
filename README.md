@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="ascii-hands.webp" width="100%" alt="Two hands reaching for each other, drawn in blue ASCII characters" />
+
 <img src="banner-blue.jpg" width="100%" alt="Two halftone hands reaching for each other on electric blue" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=900&color=0A74FF&center=true&vCenter=true&width=640&lines=Hey%2C+I'm+Dhruv+%F0%9F%91%8B;Co-founder+%26+CEO+%40+Cnvrted;Using+Claude%2C+bro;Becoming+me%2C+dawg." alt="Hey, I'm Dhruv · Co-founder & CEO @ Cnvrted · Using Claude, bro · Becoming me, dawg." />
@@ -53,9 +55,5 @@ dhruv:
 
   <sub>🎧 Listening to qawwali and figuring out what to build next :)</sub>
 </div>
-
-<br/>
-
-<img src="ascii-hands.webp" width="100%" alt="Two hands reaching for each other, drawn in blue ASCII characters" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0A74FF&height=110&section=footer" width="100%" />
