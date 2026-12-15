@@ -54,4 +54,8 @@ dhruv:
   <sub>🎧 Listening to qawwali and figuring out what to build next :)</sub>
 </div>
 
+<br/>
+
+<img src="ascii-hands.webp" width="100%" alt="Two hands reaching for each other, drawn in blue ASCII characters" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0A74FF&height=110&section=footer" width="100%" />
