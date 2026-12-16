@@ -41,6 +41,11 @@ dhruv:
 
 </div>
 
+## ✍️ Notes from my desk
+
+- [I let OpenAI Skydive use my Mac](https://whatithink.blog/posts/openai-skydive-computer-use/) — what surprised me about handing over the keyboard.
+- [What changed when Cursor became Grok Build](https://whatithink.blog/posts/cursor-is-grok-build/) — the deal, the models and the new team mentions.
+
 ## 🎬 Off the terminal
 
 <div align="center">
